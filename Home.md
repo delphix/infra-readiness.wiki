@@ -1,5 +1,6 @@
 ### **Overview**
 
+![NetworkTest with Target](infra-readiness/images/network_targethost.png)
 | **Java**                                                    | 
 |----|
 | ![java](/images/network_targethost.png?raw=true "Screenshot JAVA") |
