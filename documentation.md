@@ -26,7 +26,7 @@ Note – The connection to ESX uses pyVmomi which is the Python SDK for the VMwa
 
 https://github.com/vmware/pyvmomi
 
-**Running the automated network script**
+## **Running the automated network script**
 
 This script can be run on any windows host, which can access Delphix engine. The script needs the hosts to be added to the Delphix engine & delphix_admin password. It runs the latency and throughput on all the hosts added.
 
