@@ -1,3 +1,33 @@
-**Overview**
+## # **Overview**
 
 Infra-readiness is a set of scripts, which are delivered by Delphix professional services team. Scripts are written in Python and compiled to run from windows No knowledge of Python is required. In fact, no programming experience whatsoever is required to use these scripts. The scripts gather the ESX & VM settings of the Delphix engine and also run automated network tests.
+
+**## Installing Infra Readiness Scripts**
+Infrastructure readiness scripts are provided as a zip file. It can be unzipped on windows.
+Ex.
+$ Unzip infrareadinessV1.0.zip
+This gives us 2 scripts, chk_esxi_settings.exe & exec_network_test.exe
+
+## **Running the ESX script**
+This script is run from windows host which can access ESX server. It needs either a root access to ESX or a read only user on the ESX host, the Delphix VM hostname/IP address & the disk type to be allocated.
+c:\>chk_esxi_settings.exe 
+-u username (root or read only ESX user)
+-e Delphix VM hostname/ Delphix VM Ipaddress
+-c to override certificate check for ESX
+-t disk type ssd or non ssd
+Example-
+ c:\>chk_esxi_settings.sh -u root  -e <Delphix_engine_IP> -t ssd/nonssd
+c:\>chk_esxi_settings.sh -u root  -e <Delphix_engine_IP>  -c -t nonssd/ssd
+
+Note – The connection to ESX uses pyVmomi which is the Python SDK for the VMware vSphere API that allows you to manage ESX, ESXi, and vCenter.
+
+https://github.com/vmware/pyvmomi
+
+**## Running the automated network script**
+
+This script can be run on any windows host, which can access Delphix engine. The script needs the hosts to be added to the Delphix engine & delphix_admin password. It runs the latency and throughput on all the hosts added.
+c:\>exec_network_test.exe –e <delphix_engine_ip> -u delphix_admin (to run on all hosts)
+c:\>exec_network_tests.exe –e <delphix_engine_ip> -u delphix_admin –t “host_ip” (to run on specific host, use comma separated if more than one host)
+c:\>exec_network_tests.exe –e <delphix_engine_ip> -u delphix_admin –t “host_ip”  -f (to force run on specific host/hosts)
+
+
