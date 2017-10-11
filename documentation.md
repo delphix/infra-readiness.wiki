@@ -1,4 +1,4 @@
-## # **Overview**
+## **## **Overview****
 
 Infra-readiness is a set of scripts, which are delivered by Delphix professional services team. Scripts are written in Python and compiled to run from windows No knowledge of Python is required. In fact, no programming experience whatsoever is required to use these scripts. The scripts gather the ESX & VM settings of the Delphix engine and also run automated network tests.
 
@@ -26,7 +26,7 @@ Note – The connection to ESX uses pyVmomi which is the Python SDK for the VMwa
 
 https://github.com/vmware/pyvmomi
 
-**## Running the automated network script**
+## ****## Running the automated network script****
 
 This script can be run on any windows host, which can access Delphix engine. The script needs the hosts to be added to the Delphix engine & delphix_admin password. It runs the latency and throughput on all the hosts added.
 
