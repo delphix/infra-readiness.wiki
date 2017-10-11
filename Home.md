@@ -20,9 +20,9 @@ c:\>chk_esxi_settings.exe
 -t disk type ssd or non ssd
 Example-
 
-c:\>chk_esxi_settings.sh -u root  -e <Delphix_engine_IP> -t ssd/nonssd
-
-c:\>chk_esxi_settings.sh -u root  -e <Delphix_engine_IP>  -c -t nonssd/ssd
+c:\>chk_esxi_settings.sh -u root  -e <Delphix_engine_IP> -t ssd/non_ssd
+c:\>chk_esxi_settings.sh -u root  -e <Delphix_engine_IP>  -c -t ssd
+c:\>chk_esxi_settings.sh -u root  -e <Delphix_engine_IP>  -c -t non_ssd
 
 Note – The connection to ESX uses pyVmomi which is the Python SDK for the VMware vSphere API that allows you to manage ESX, ESXi, and vCenter.
 https://github.com/vmware/pyvmomi
