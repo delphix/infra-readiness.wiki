@@ -25,8 +25,15 @@ c:\>chk_esxi_settings.sh -u root  -e <Delphix_engine_IP> -t ssd/nonssd
 c:\>chk_esxi_settings.sh -u root  -e <Delphix_engine_IP>  -c -t nonssd/ssd
 
 Note – The connection to ESX uses pyVmomi which is the Python SDK for the VMware vSphere API that allows you to manage ESX, ESXi, and vCenter.
-
 https://github.com/vmware/pyvmomi
+
+| **ESX screenshot1** |
+|----|
+|![ESX screenshot1](https://github.com/delphix/infra-readiness/blob/master/images/ESX1.png)|
+
+| **ESX screenshot2** |
+|----|
+|![ESX screenshot1](https://github.com/delphix/infra-readiness/blob/master/images/ESX2.png)|
 
 ## **Running the automated network script**
 
@@ -39,6 +46,10 @@ c:\>exec_network_tests.exe –e <delphix_engine_ip> -u delphix_admin –t “hos
 c:\>exec_network_tests.exe –e <delphix_engine_ip> -u delphix_admin –t “host_ip”  -f (to force run on specific host/hosts)
 
 
-| **NetworkTest with Target** |
+| **NetworkTest with all Targets** |
 |----|
 |![NetworkTest with Target](https://github.com/delphix/infra-readiness/blob/master/images/Network_test1.png)|
+
+| **NetworkTest with few Targets** |
+|----|
+|![NetworkTest with Target](https://github.com/delphix/infra-readiness/blob/master/images/Network-test2.png)|
