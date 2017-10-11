@@ -1,8 +1,6 @@
 ### **Overview**
 
-| **NetworkTest with Target** |
-|----|
-|![NetworkTest with Target](https://github.com/delphix/infra-readiness/blob/master/images/network_targethost.png)|
+
 
 Infra-readiness is a set of scripts, which are delivered by Delphix professional services team. Scripts are written in Python and compiled to run from windows No knowledge of Python is required. In fact, no programming experience whatsoever is required to use these scripts. The scripts gather the ESX & VM settings of the Delphix engine and also run automated network tests.
 
@@ -41,3 +39,6 @@ c:\>exec_network_tests.exe –e <delphix_engine_ip> -u delphix_admin –t “hos
 c:\>exec_network_tests.exe –e <delphix_engine_ip> -u delphix_admin –t “host_ip”  -f (to force run on specific host/hosts)
 
 
+| **NetworkTest with Target** |
+|----|
+|![NetworkTest with Target](https://github.com/delphix/infra-readiness/blob/master/images/Screen Shot 2017-10-11 at 12.35.17 PM.png)|
