@@ -41,4 +41,4 @@ c:\>exec_network_tests.exe –e <delphix_engine_ip> -u delphix_admin –t “hos
 
 | **NetworkTest with Target** |
 |----|
-|![NetworkTest with Target](https://github.com/delphix/infra-readiness/blob/master/images/Screen Shot 2017-10-11 at 12.35.17 PM.png)|
+|![NetworkTest with Target](https://github.com/delphix/infra-readiness/blob/master/images/Network_test1.png)|
