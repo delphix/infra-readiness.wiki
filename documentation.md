@@ -2,7 +2,7 @@
 
 Infra-readiness is a set of scripts, which are delivered by Delphix professional services team. Scripts are written in Python and compiled to run from windows No knowledge of Python is required. In fact, no programming experience whatsoever is required to use these scripts. The scripts gather the ESX & VM settings of the Delphix engine and also run automated network tests.
 
-**## Installing Infra Readiness Scripts**
+## **Installing Infra Readiness Scripts**
 Infrastructure readiness scripts are provided as a zip file. It can be unzipped on windows.
 Ex.
 $ Unzip infrareadinessV1.0.zip
