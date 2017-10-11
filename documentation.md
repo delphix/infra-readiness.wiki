@@ -1,4 +1,4 @@
-## **## **Overview****
+**## **Overview****
 
 Infra-readiness is a set of scripts, which are delivered by Delphix professional services team. Scripts are written in Python and compiled to run from windows No knowledge of Python is required. In fact, no programming experience whatsoever is required to use these scripts. The scripts gather the ESX & VM settings of the Delphix engine and also run automated network tests.
 
@@ -9,7 +9,7 @@ $ Unzip infrareadinessV1.0.zip
 This gives us 2 scripts, chk_esxi_settings.exe & exec_network_test.exe
 
 ## **Running the ESX script**
-This script is run from windows host which can access ESX server. It needs either a root access to ESX or a read only user on the ESX host, the Delphix VM hostname/IP address & the disk type to be allocated.
+This script is run from windows host which can access ESX server. It needs either a root access to ESX or a read-only user on the ESX host, the Delphix VM hostname/IP address & the disk type to be allocated.
 
 c:\>chk_esxi_settings.exe 
 -u username (root or read only ESX user)
