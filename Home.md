@@ -50,6 +50,6 @@ c:\>exec_network_tests.exe –e <delphix_engine_ip> -u delphix_admin –t “hos
 |----|
 |![NetworkTest with Target](https://github.com/delphix/infra-readiness/blob/master/images/Network_test1.png)|
 
-| **NetworkTest with few Targets** |
+| **NetworkTest on selected Targets** |
 |----|
 |![NetworkTest with Target](https://github.com/delphix/infra-readiness/blob/master/images/network_targethost.png)|
