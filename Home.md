@@ -36,11 +36,11 @@ optional arguments:
                         
 Example-
 
-c:\>chk_esxi_settings.sh -s <ESX_HOST_Ip> -u root  -e <Delphix_engine_IP> -t ssd/non_ssd -o 80
+c:\>chk_esxi_settings.exe -s <ESX_HOST_Ip> -u root  -e <Delphix_engine_IP> -t ssd/non_ssd -o 80
 
-c:\>chk_esxi_settings.sh -s <ESX_HOST_Ip> -u root  -e <Delphix_engine_IP>  -c -t ssd
+c:\>chk_esxi_settings.exe -s <ESX_HOST_Ip> -u root  -e <Delphix_engine_IP>  -c -t ssd
 
-c:\>chk_esxi_settings.sh -s <ESX_HOST_Ip> -u root  -e <Delphix_engine_IP>  -c -t non_ssd
+c:\>chk_esxi_settings.exe s <ESX_HOST_Ip> -u root  -e <Delphix_engine_IP>  -c -t non_ssd
 
 Note – The connection to ESX uses pyVmomi which is the Python SDK for the VMware vSphere API that allows you to manage ESX, ESXi, and vCenter.
 https://github.com/vmware/pyvmomi
@@ -59,9 +59,9 @@ This script can be run on any windows host, which can access Delphix engine. The
 
 c:\>exec_network_test.exe –e <delphix_engine_ip> -u delphix_admin (to run on all hosts)
 
-c:\>exec_network_tests.exe –e <delphix_engine_ip> -u delphix_admin –t “host_ip” (to run on specific host, use comma separated if more than one host)
+c:\>exec_network_test.exe –e <delphix_engine_ip> -u delphix_admin –t “host_ip” (to run on specific host, use comma separated if more than one host)
 
-c:\>exec_network_tests.exe –e <delphix_engine_ip> -u delphix_admin –t “host_ip”  -f (to force run on specific host/hosts)
+c:\>exec_network_test.exe –e <delphix_engine_ip> -u delphix_admin –t “host_ip”  -f (to force run on specific host/hosts)
 
 
 | **NetworkTest with all Targets** |
