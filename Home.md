@@ -7,7 +7,7 @@ Infra-readiness is a set of scripts, which are delivered by Delphix professional
 ## **Installing Infra Readiness Scripts**
 Infrastructure readiness scripts are provided as a zip file. It can be unzipped on windows.
 
-c:\> Unzip infrareadinessV1.0.zip
+c:\> unzip InfrareadinessV1.0.zip
 
 This gives us 2 scripts, chk_esxi_settings.exe & exec_network_test.exe
 
