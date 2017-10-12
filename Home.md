@@ -13,16 +13,33 @@ This gives us 2 scripts, chk_esxi_settings.exe & exec_network_test.exe
 ## **Running the ESX script**
 This script is run from windows host which can access ESX server. It needs either a root access to ESX or a read-only user on the ESX host, the Delphix VM hostname/IP address & the disk type to be allocated.
 
-c:\>chk_esxi_settings.exe 
--u username (root or read only ESX user)
--e Delphix VM hostname/ Delphix VM Ipaddress
--c to override certificate check for ESX
--t disk type ssd or non ssd
+c:\>chk_esxi_settings.exe -h
+usage: chk_esxi_settings.exe [-h] -s HOST [-o PORT] -u USER [-p PASSWORD] -e  VM [-c] [-t DISK_TYPE]
+                            
+optional arguments:
+  -h, --help   show this help message and exit
+
+  -s HOST, --host HOST  Remote host to connect to
+
+  -o PORT, --port PORT  Port to connect on
+
+  -u USER, --user USER  Username to use when connecting to host
+
+  -p PASSWORD, --password PASSWORD Password to use when connecting to host
+                      
+  -e VM, --vm VM        One or more Virtual Machines to report on
+
+  -c, --cert_check_skip skip ssl certificate check
+                        
+  -t DISK_TYPE, --disk_type DISK_TYPE Disk Storage Type (non_ssd (default) | ssd
+                        
 Example-
 
-c:\>chk_esxi_settings.sh -u root  -e <Delphix_engine_IP> -t ssd/non_ssd
-c:\>chk_esxi_settings.sh -u root  -e <Delphix_engine_IP>  -c -t ssd
-c:\>chk_esxi_settings.sh -u root  -e <Delphix_engine_IP>  -c -t non_ssd
+c:\>chk_esxi_settings.sh -s <ESX_HOST_Ip> -u root  -e <Delphix_engine_IP> -t ssd/non_ssd -o 80
+
+c:\>chk_esxi_settings.sh -s <ESX_HOST_Ip> -u root  -e <Delphix_engine_IP>  -c -t ssd
+
+c:\>chk_esxi_settings.sh -s <ESX_HOST_Ip> -u root  -e <Delphix_engine_IP>  -c -t non_ssd
 
 Note – The connection to ESX uses pyVmomi which is the Python SDK for the VMware vSphere API that allows you to manage ESX, ESXi, and vCenter.
 https://github.com/vmware/pyvmomi
